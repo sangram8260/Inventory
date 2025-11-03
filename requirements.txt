@@ -1,0 +1,8 @@
+streamlit==1.39.0
+mysql-connector-python==9.0.0
+bcrypt==4.2.0
+pandas==2.2.3
+fpdf==1.7.2
+smtplib
+email-validator==2.2.0
+python-dotenv==1.0.1
